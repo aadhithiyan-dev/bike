@@ -1,0 +1,66 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+.home{
+    background-color:black;
+    color:beige;
+    padding:20px;
+    margin: 2px;
+    border-bottom-style:groove;
+}
+li,ul,h1{
+    display:inline;
+}
+ul{
+    margin-left:60%;
+}
+li{
+    cursor:pointer; 
+}
+li:hover{
+    color:greenyellow;
+}
+.head:hover{
+    color:aquamarine;
+}
+input{
+    width:60%;
+    padding:15px;
+} 
+.search{
+    padding:15px;
+    text-align:center;
+    cursor:text;
+}
+.first,.second,.third{
+    height: 305px;
+    width: 250px;
+    border-width:2.5px;
+    border-style:double;
+    display:inline-block;
+    padding:5px;
+
+}
+.first img,.second img,.third img{
+    height:200px;
+    width: 250px;
+
+}
+.items{
+    text-align:center;
+    padding:20px;
+    margin: 5px;
+}
+.about{
+    text-align:center;
+    margin-top:30px;
+    padding:25px;
+}
+.contact{
+    text-align:center;
+    background-color:black;
+    color:burlywood;
+    padding:25px
+    
+}
